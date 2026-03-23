@@ -1,0 +1,21 @@
+# Source files
+src/
+public/
+index.html
+
+# Config files
+vite.config.ts
+tsconfig.json
+.gitignore
+
+# Development
+node_modules/
+*.log
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
