@@ -1,0 +1,37 @@
+{
+  "name": "my-web-components",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A Web Component library built with Vite + TypeScript",
+  "main": "./dist/main.js",
+  "module": "./dist/main.es.js",
+  "types": "./dist/types/main.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/main.es.js",
+      "require": "./dist/main.cjs.js",
+      "types": "./dist/types/main.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^8.0.1",
+    "vite-plugin-dts": "^4.5.0"
+  },
+  "keywords": [
+    "web-components",
+    "vite",
+    "typescript",
+    "button"
+  ],
+  "author": "",
+  "license": "MIT"
+}
