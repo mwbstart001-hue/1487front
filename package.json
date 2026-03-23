@@ -1,0 +1,38 @@
+{
+  "name": "wc-button-lib",
+  "version": "1.0.0",
+  "description": "A Web Component Button Library built with Vite and TypeScript",
+  "type": "module",
+  "main": "./dist/wc-button-lib.umd.cjs",
+  "module": "./dist/wc-button-lib.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/wc-button-lib.js",
+      "require": "./dist/wc-button-lib.umd.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./dist/style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc --emitDeclarationOnly --declaration",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "web-component",
+    "button",
+    "vite",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12"
+  }
+}

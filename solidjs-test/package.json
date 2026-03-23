@@ -1,0 +1,19 @@
+{
+  "name": "solidjs-test",
+  "version": "1.0.0",
+  "description": "Test project for wc-button-lib in SolidJS",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "solid-js": "^1.8.15"
+  },
+  "devDependencies": {
+    "vite": "^5.0.12",
+    "vite-plugin-solid": "^2.10.2",
+    "typescript": "^5.3.3"
+  }
+}
