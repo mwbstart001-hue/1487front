@@ -1,10 +1,10 @@
 # Solid Web Components UI
 
-这是一个基于 Vite + TypeScript 构建的 Web Component UI 组件库，专为 SolidJS 项目设计。编译后可发布到 NPM，在其他 SolidJS 项目中可通过 npm install 安装使用。
+这是一个基于 React + Electron 构建的 Web Component UI 组件库，专为 SolidJS 项目设计。编译后可发布到 NPM，在其他 SolidJS 项目中可通过 npm install 安装使用。
 
 ## 项目特点
 
-- ✅ 基于 Vite + TypeScript 构建
+- ✅ 基于 React + Electron  构建
 - ✅ 支持 Web Component 标准
 - ✅ 专为 SolidJS 项目优化
 - ✅ 支持一键 Docker 部署
